@@ -303,5 +303,6 @@ If you find our survey helpful, please consider citing our paper:
 | 2025-10 | `AEPO` | Arbitrary Entropy Policy Optimization Breaks The Exploration Bottleneck of Reinforcement Learning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.08141) | [![GitHub Stars](https://img.shields.io/github/stars/597358816/AEPO?style=for-the-badge&logo=github&label=GitHub&color=black)]( https://github.com/597358816/AEPO)|
 | 2025-09 | `AEnt` | On Entropy Control in LLM-RL Algorithms | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.03493) | -|
 | 2025-09 | `SIREN` | Rethinking Entropy Regularization in Large Reasoning Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.25133) | [![GitHub Stars](https://img.shields.io/github/stars/Linn3a/siren?style=for-the-badge&logo=github&label=GitHub&color=black)]( https://github.com/Linn3a/siren)|
+| 2019-12 | `Dual-Clip PPO` | Mastering Complex Control in MOBA Games with Deep Reinforcement Learning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1912.09729) | - |
 
 </details>
